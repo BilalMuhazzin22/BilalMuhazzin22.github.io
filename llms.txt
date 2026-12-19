@@ -1,34 +1,30 @@
 # Bilal Muhazzin
 
-> Bilal Muhazzin is a digital marketing specialist in Mangaluru, Karnataka, India, who uses SEO, Google Ads and Meta Ads to bring local businesses more calls, chats and enquiries. His campaigns have run for businesses in India and Saudi Arabia.
-
-Bilal Muhazzin is a Digital Marketing Specialist at Komquest Solutions (since July 2026) and a freelance Social Media Manager for One Planet Technologies LLP (since June 2026). He holds a Bachelor of Commerce in Accounting from St. Aloysius (Deemed to be University), 2022–2025, and completed the upGrad Professional Certificate Programme in Digital Marketing and Advertising in 2025.
+> Bilal Muhazzin is a performance marketer based in Mangaluru, Karnataka, India. He helps businesses across India and the GCC attract calls and WhatsApp enquiries through Google Ads, Meta Ads and local SEO.
 
 ## Profile
 
-- [About](https://bilalmuhazzin22.github.io/#about): background, current roles and quick facts
-- [Experience](https://bilalmuhazzin22.github.io/#experience): Komquest Solutions, One Planet Technologies LLP (one Facebook and Instagram campaign reached a ₹27.91 cost per WhatsApp lead), Bluebird Data Solutions, OneCity Technologies and Nexus Select Trust
-- [Education](https://bilalmuhazzin22.github.io/#education): B.Com in Accounting and the upGrad digital marketing certificate
+- [About](https://bilalmuhazzin22.github.io/#about) covers Bilal’s approach to campaign targeting, budgets and measurement.
+- [Experience](https://bilalmuhazzin22.github.io/#experience) includes his current roles as Performance Marketer at Komquest Solutions since July 2026 and Freelance Performance Marketer at HiPRO since May 2026. He was a Digital Marketing Executive at One Planet Technologies LLP from June to October 2026. His earlier roles were with OneCity Technologies and Nexus Select Trust.
+- [Education and certifications](https://bilalmuhazzin22.github.io/#education) include a Bachelor of Commerce from St. Aloysius College, a professional certificate in digital marketing and advertising from upGrad and Google Skillshop’s AI-Powered Performance Ads Certification.
 
 ## Work
 
-- [Campaign results](https://bilalmuhazzin22.github.io/#portfolio): six Google Ads and Meta Ads campaigns from August to November 2026, client names withheld
-- [Services](https://bilalmuhazzin22.github.io/#expertise): local SEO and Google Business Profile, Google Ads and Meta Ads, social media and content
-- [Skills and tools](https://bilalmuhazzin22.github.io/#tools): Google Ads, Meta Ads, Search Console, Semrush, Ubersuggest, Google Business Profile, GA4, Excel, Google Sheets, Canva, Adobe Express, WordPress, Blogger, ChatGPT, Claude and Gemini
+- [Selected work](https://bilalmuhazzin22.github.io/#projects) includes six recent campaigns and four earlier projects.
+- [Services](https://bilalmuhazzin22.github.io/#expertise) cover Google Ads, Meta Ads, local SEO, Google Business Profile, social media and content.
+- [Skills and tools](https://bilalmuhazzin22.github.io/#tools) include Search Console, Semrush, Ubersuggest, Google Analytics 4, Excel, Google Sheets, Canva, Adobe Express, WordPress, Blogger, ChatGPT, Claude and Gemini.
 
-## Campaign results (August to November 2026, client names withheld)
+## Campaign results from August to November 2026
 
-- Signage and design company, Meta Ads chat campaign, August 2026: 146 WhatsApp and Messenger conversations at ₹23.22 each, ₹3,390 spent, 16,215 people reached
-- Yoga and wellness program in two cities, Meta Ads chat campaign, October 2026: 123 conversations at ₹32.42 each, 164,823 people reached
-- Entertainment venue launch, Meta Ads chat campaign, November 2026: 66 conversations at ₹9.09 each, ₹600 spent
-- Stationery and office supplies retailer in Saudi Arabia, Google Ads Performance Max, October to November 2026: direction requests and calls went from 77 in the launch week to 170 in the best week; click-through rate went from 0.83% to 10.74%
-- IT and printer supplies retailer in Saudi Arabia, Google Ads Performance Max, October to November 2026: 172 direction requests and calls in the best week; Arabic ads beat English with 135 customer actions against 69 in the first 12 days
-- Private holiday villa, Meta Ads awareness campaign: 56,495 people reached for ₹127
-
-Google Ads results count direction requests and calls recorded as conversions. Meta results count messaging conversations started.
+- [IT and printer supplies retailer](https://bilalmuhazzin22.github.io/work/riyadh-it-supplies/) recorded 172 direction requests and calls in its best week. In the first 12 days, Arabic ads generated 135 actions and English ads generated 69.
+- [Stationery and office supplies retailer](https://bilalmuhazzin22.github.io/work/riyadh-stationery/) recorded 77 direction requests and calls in the first five days and 170 in its best week. Click-through rate rose from 0.83% to 10.74%.
+- [Signage and design company](https://bilalmuhazzin22.github.io/work/signage-and-design/) started 146 conversations at ₹23.22 each on ₹3,390 in ad spend and reached 16,215 people.
+- [Yoga and wellness programme](https://bilalmuhazzin22.github.io/work/yoga-and-wellness/) started 123 conversations at ₹32.42 each and reached 164,823 people.
+- [Entertainment venue launch](https://bilalmuhazzin22.github.io/work/entertainment-venue/) started 66 conversations at ₹9.09 each on ₹600 in ad spend.
+- [Private holiday villa](https://bilalmuhazzin22.github.io/work/holiday-villa/) reached 56,495 people on ₹127 in ad spend.
 
 ## Contact
 
 - [Frequently asked questions](https://bilalmuhazzin22.github.io/#faq)
-- [Contact](https://bilalmuhazzin22.github.io/#contact): bilalmuhazzin650@gmail.com, +91 70192 28564
+- [Contact Bilal](https://bilalmuhazzin22.github.io/#contact) by email at bilalmuhazzin650@gmail.com or by phone at +91 70192 28564.
 - [LinkedIn](https://www.linkedin.com/in/bilal-muhazzin22/)
